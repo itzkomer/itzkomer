@@ -13,9 +13,9 @@ I use my background in mathematics to analyze data patterns and build better sec
 *  Leveraging Python for security data visualization.
 
 ### Tech Stack & Tools
-* **Languages:** Python (Pandas, Scikit-learn), C, Java.
+* **Languages:** Python, C, Java.
 * **Tools:** Eclipse, VS Code, PyCharm, Linux, Docker.
-* **Security:** Wireshark, Network Protocols (TCP/IP), Cryptography fundamentals.
+* **Security:** Wireshark, Network Protocols, Cryptography fundamentals.
 * **Mathematics:** Probability, Linear Algebra, Number Theory.
 
 ---
