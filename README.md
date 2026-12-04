@@ -1,6 +1,6 @@
 # Hi there, I'm Omer
 
-### B.Sc Student in Mathematics & Computer Science
+### B.Sc Graduate in Mathematics & Computer Science
 **Focusing on the intersection of Data Science and Cybersecurity**
 
 I use my background in mathematics to analyze data patterns and build better security mechanisms.
